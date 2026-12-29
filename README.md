@@ -12,6 +12,7 @@
 
 | Проект | Стек | Что внутри |
 |---|---|---|
+| **[Персональное портфолио (MP.)](https://prudnikovms.github.io/)** · [код](https://github.com/PrudnikovMS/PrudnikovMS.github.io) | `HTML/CSS/JS` | Главный сайт-портфолио с интерактивным терминалом MaximOS, кейсами ИИ-автоматизации, PDF-резюме и проектами |
 | **[AI Demo Portfolio (10 демо)](https://prudnikovms.github.io/ai-demo-portfolio/)** · [код](https://github.com/PrudnikovMS/ai-demo-portfolio) | `JS` `HTML/CSS` | Интерактивная витрина в браузере: сверка отчётов по артикулам, расчёт прибыли, проверка CSV перед импортом, ответы на отзывы и QA-сценарии |
 | **[Веб-портфолио (15 сайтов)](https://prudnikovms.github.io/prud-portfolio-sites/)** · [код](https://github.com/PrudnikovMS/prud-portfolio-sites) | `HTML/CSS` `Three.js` | 15 готовых веб-концептов: лендинги, многостраничный B2B-портал и интерактивные 3D-витрины |
 | **[PRUD AI E-com Daily](https://github.com/PrudnikovMS/prud-ai-e-com-daily)** | `Python` | Аналитика маркетплейсов, сверка показателей и автоматизация регулярной отчётности |
